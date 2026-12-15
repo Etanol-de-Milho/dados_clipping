@@ -1,0 +1,84 @@
+/* Visão da diretoria — cores do painel do Clipping UNEM. Celular primeiro; abre também no computador. */
+:root {
+  --verde-escuro: #064E3B;
+  --verde: #047857;
+  --verde-claro: #ECFDF5;
+  --milho: #F59E0B;
+  --milho-escuro: #92400E;
+  --milho-claro: #FFFBEB;
+  --fundo: #F8FAFC;
+  --cartao: #FDFDFB;
+  --tinta: #0F172A;
+  --texto: #475569;
+  --linha: #E2E8F0;
+  --sobe: #047857;
+  --desce: #B42318;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fundo); color: var(--tinta);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.45; }
+.caixa { max-width: 1100px; margin: 0 auto; padding: 0 18px; }
+
+.topo { background: var(--verde-escuro); color: #ECFDF5; padding: 26px 0 24px; }
+.chapeu { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--milho); }
+.topo h1 { margin: 8px 0 4px; font-size: 26px; line-height: 1.2; }
+.sub { margin: 0; font-size: 14px; color: #BFD8D5; }
+
+main section { margin: 28px 0; }
+h2 { font-size: 18px; margin: 0 0 12px; }
+h3 { font-size: 15px; margin: 0 0 10px; color: var(--texto); }
+.nota { font-size: 13px; color: var(--texto); margin: 10px 0 0; }
+.cartao { background: var(--cartao); border: 1px solid var(--linha); border-radius: 14px; padding: 16px; }
+
+/* Big numbers */
+.numeros { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.num { background: var(--cartao); border: 1px solid var(--linha); border-top: 5px solid var(--verde); border-radius: 14px; padding: 14px 14px 12px; }
+.num .valor { font-size: 38px; font-weight: 800; color: var(--verde); line-height: 1; }
+.num .rotulo { font-size: 14px; font-weight: 600; margin-top: 8px; }
+.num .compara { font-size: 13px; color: var(--texto); margin-top: 4px; }
+.sobe { color: var(--sobe); font-weight: 700; }
+.desce { color: var(--desce); font-weight: 700; }
+.igual { color: var(--texto); font-weight: 700; }
+
+/* Gráfico de tendência */
+#tendencia svg { width: 100%; max-width: 760px; height: auto; display: block; margin: 0 auto; }
+/* Nada passa da largura da tela no celular */
+.numeros > *, .duas > *, .lista li, .chips, main section { min-width: 0; }
+.lista a, .chip, .num .rotulo, .topo h1, .sub { overflow-wrap: anywhere; }
+.legenda { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--texto); margin-top: 8px; }
+.legenda span::before { content: ""; display: inline-block; width: 14px; height: 4px; border-radius: 2px; margin-right: 6px; vertical-align: middle; background: var(--cor); }
+
+/* Temas */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { background: var(--verde-claro); border: 1px solid #A7F3D0; color: var(--verde-escuro); border-radius: 999px; padding: 6px 12px; font-size: 14px; font-weight: 600; }
+.chip small { font-weight: 400; color: var(--texto); margin-left: 4px; }
+
+/* Barras */
+.barra { display: grid; grid-template-columns: 9em 1fr 2.5em; align-items: center; gap: 8px; margin: 7px 0; font-size: 14px; }
+.barra .nome { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.barra .trilho { background: var(--linha); border-radius: 6px; height: 12px; }
+.barra .cheio { background: var(--verde); border-radius: 6px; height: 12px; }
+.barra .qtd { text-align: right; font-weight: 700; }
+
+/* Listas de notícias */
+.lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.lista li { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 12px 14px; }
+.lista a { color: var(--tinta); font-weight: 600; text-decoration: none; }
+.lista a:hover { text-decoration: underline; }
+.lista .meta { font-size: 13px; color: var(--texto); margin-top: 4px; }
+.lista .tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--milho-escuro); background: var(--milho-claro); border: 1px solid #FDE68A; border-radius: 6px; padding: 1px 7px; margin: 0 6px 6px 0; }
+#sensiveis li { border-left: 5px solid var(--milho); }
+.vazio { color: var(--texto); font-size: 14px; }
+
+.duas { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.rodape { border-top: 1px solid var(--linha); padding: 18px 0 30px; font-size: 13px; color: var(--texto); }
+
+@media (min-width: 760px) {
+  .topo h1 { font-size: 34px; }
+  .numeros { grid-template-columns: repeat(3, 1fr); }
+  .num .valor { font-size: 46px; }
+  .duas { grid-template-columns: 1fr 1fr; }
+  h2 { font-size: 20px; }
+}
+
+[hidden] { display: none !important; }

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Clipping UNEM · Visão da diretoria</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="caixa">
+      <p class="chapeu">Clipping UNEM · Visão da diretoria</p>
+      <h1 id="titulo-semana">Carregando a semana…</h1>
+      <p class="sub" id="atualizado"></p>
+    </div>
+  </header>
+
+  <main class="caixa">
+    <section aria-labelledby="h-numeros">
+      <h2 id="h-numeros">A semana em números</h2>
+      <div class="numeros" id="numeros"></div>
+      <p class="nota" id="parcial"></p>
+    </section>
+
+    <section aria-labelledby="h-tendencia">
+      <h2 id="h-tendencia">Tendência por semana</h2>
+      <div class="cartao"><div id="tendencia"></div><div class="legenda" id="legenda-tendencia"></div></div>
+    </section>
+
+    <section aria-labelledby="h-temas">
+      <h2 id="h-temas">Temas em alta</h2>
+      <div class="chips" id="temas"></div>
+    </section>
+
+    <section aria-labelledby="h-players">
+      <h2 id="h-players">Empresas na mídia</h2>
+      <div class="cartao" id="players"></div>
+    </section>
+
+    <section aria-labelledby="h-sensiveis">
+      <h2 id="h-sensiveis">Temas sensíveis</h2>
+      <ul class="lista" id="sensiveis"></ul>
+    </section>
+
+    <section aria-labelledby="h-destaques">
+      <h2 id="h-destaques">Destaques da semana</h2>
+      <ol class="lista" id="destaques"></ol>
+    </section>
+
+    <section aria-labelledby="h-onde">
+      <h2 id="h-onde">Onde saiu</h2>
+      <div class="duas">
+        <div class="cartao"><h3>Por tipo de veículo</h3><div id="por-tier"></div></div>
+        <div class="cartao" id="quadro-estado"><h3>Por estado</h3><div id="por-estado"></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="caixa">
+      <p id="como">Como é medido: notícias do Google Notícias e de redes sociais indexadas, buscadas de hora em hora e classificadas pelo Clipping UNEM. Semana de segunda a domingo. "Alcance" aqui é aproximado: veículos diferentes, grande imprensa e posts em redes sociais.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
