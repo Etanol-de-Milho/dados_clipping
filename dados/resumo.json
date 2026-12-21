@@ -1,43 +1,43 @@
 {
- "geradoEm": "2026-12-20T09:36:04.063Z",
+ "geradoEm": "2026-12-21T09:36:38.060Z",
  "inicioMonitoramento": "2026-11-27",
  "semana": {
+  "inicio": "2026-12-14",
+  "fim": "2026-12-20"
+ },
+ "semanaAnterior": {
   "inicio": "2026-12-07",
   "fim": "2026-12-13"
  },
- "semanaAnterior": {
-  "inicio": "2026-11-30",
-  "fim": "2026-12-06"
- },
  "parcial": {
-  "inicio": "2026-12-14",
-  "ate": "2026-12-20",
-  "noticias": 193
+  "inicio": "2026-12-21",
+  "ate": "2026-12-21",
+  "noticias": 2
  },
  "numeros": {
   "noticias": {
-   "atual": 136,
-   "anterior": 169
+   "atual": 204,
+   "anterior": 136
   },
   "veiculos": {
-   "atual": 41,
-   "anterior": 67
+   "atual": 88,
+   "anterior": 41
   },
   "tier1": {
-   "atual": 10,
-   "anterior": 17
+   "atual": 25,
+   "anterior": 10
   },
   "redes": {
-   "atual": 72,
-   "anterior": 70
+   "atual": 85,
+   "anterior": 72
   },
   "unem": {
-   "atual": 0,
-   "anterior": 1
+   "atual": 2,
+   "anterior": 0
   },
   "sensiveis": {
-   "atual": 8,
-   "anterior": 11
+   "atual": 14,
+   "anterior": 8
   }
  },
  "serie": [
@@ -71,173 +71,182 @@
   {
    "inicio": "2026-12-14",
    "fim": "2026-12-20",
-   "parcial": true,
+   "parcial": false,
    "incompleta": false,
-   "noticias": 193,
+   "noticias": 204,
    "unem": 2,
    "sensiveis": 14
+  },
+  {
+   "inicio": "2026-12-21",
+   "fim": "2026-12-27",
+   "parcial": true,
+   "incompleta": false,
+   "noticias": 2,
+   "unem": 0,
+   "sensiveis": 1
   }
  ],
  "temas": [
   {
    "tema": "Etanol de milho",
-   "atual": 49,
-   "anterior": 44
+   "atual": 74,
+   "anterior": 49
   },
   {
    "tema": "Etanol e milho",
-   "atual": 13,
-   "anterior": 26
-  },
-  {
-   "tema": "DDG",
-   "atual": 10,
-   "anterior": 16
-  },
-  {
-   "tema": "IMO",
-   "atual": 7,
-   "anterior": 18
+   "atual": 33,
+   "anterior": 13
   },
   {
    "tema": "SAF",
-   "atual": 7,
-   "anterior": 3
+   "atual": 20,
+   "anterior": 7
   },
   {
-   "tema": "Política de biocombustíveis",
-   "atual": 5,
-   "anterior": 3
-  },
-  {
-   "tema": "Transição Energética",
-   "atual": 4,
-   "anterior": 6
+   "tema": "DDG",
+   "atual": 9,
+   "anterior": 10
   },
   {
    "tema": "Abastecimento de etanol",
-   "atual": 4,
-   "anterior": 8
+   "atual": 7,
+   "anterior": 4
+  },
+  {
+   "tema": "ProBioQAV",
+   "atual": 7,
+   "anterior": 1
+  },
+  {
+   "tema": "Biomassa / lenha",
+   "atual": 7,
+   "anterior": 2
+  },
+  {
+   "tema": "Transição Energética",
+   "atual": 6,
+   "anterior": 4
   }
  ],
  "players": [
   {
-   "nome": "Inpasa",
-   "atual": 13,
-   "anterior": 11
-  },
-  {
-   "nome": "Três Tentos",
-   "atual": 11,
-   "anterior": 19
-  },
-  {
-   "nome": "Fazendão",
-   "atual": 5,
-   "anterior": 9
-  },
-  {
-   "nome": "FS Bioenergia",
-   "atual": 3,
-   "anterior": 0
-  },
-  {
-   "nome": "Atvos",
-   "atual": 3,
+   "nome": "São Martinho",
+   "atual": 18,
    "anterior": 2
   },
   {
-   "nome": "São Martinho",
+   "nome": "Inpasa",
+   "atual": 13,
+   "anterior": 13
+  },
+  {
+   "nome": "Brasbio",
+   "atual": 13,
+   "anterior": 0
+  },
+  {
+   "nome": "Neomille",
+   "atual": 4,
+   "anterior": 1
+  },
+  {
+   "nome": "Atvos",
    "atual": 2,
-   "anterior": 4
+   "anterior": 3
   },
   {
-   "nome": "Aprosoja",
-   "atual": 1,
+   "nome": "Cerradinho",
+   "atual": 2,
+   "anterior": 0
+  },
+  {
+   "nome": "Abramilho",
+   "atual": 2,
    "anterior": 1
   },
   {
-   "nome": "Agrícola Alvorada",
+   "nome": "Fazendão",
    "atual": 1,
-   "anterior": 1
+   "anterior": 5
   }
  ],
  "sensiveis": [
   {
-   "titulo": "Preço do etanol cai na semana, com recuo de 1,76% no anidro e de 0,13% no hidratado",
-   "veiculo": "Portal do Agronegócio",
-   "data": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU29JOC1fSVdIdHpEaWYtdURJRTJKaE5ZS2dIYkVwbVo0c2UtOTEwZzdKckFpYmN3OGZBUlpPcUV5eW0yZVlSdHg0UFVJcUY5dlBSSE1xSlN6UGR2cWtRQThGV1R2RGdVRmhIMl9JWkFtSmJjbWNoaXRETnZFVUYtOGN4MnQ2WTAxM3ljZ1hubTVVbTVNSXF5eFp2blZTVnNQaDlXNm5tdmRYWURQdjV6aFpNVkM2U0lWN3ZYc3I1RGNKOG5Id3FOZ3ZaMDN1MktuZUlPeWowd2t6S0QzMlNva1paZlZlNXloMUow?oc=5",
+   "titulo": "Mato Grosso aprova 16 ações para ampliar oferta de biomassa às usinas de etanol de milho a partir de 2027",
+   "veiculo": "CPG Click Petróleo e Gás",
+   "data": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVllYa2RKNk41MkptZTdySjd1eV9ZdWhyT240NXgtM0JsOXdra0ptYnZ2TVphc1VzRXFwMXF6RVFHWHVkNTdpWVR3cDB3bXdaaXVUWGNTa2VPRmFhb2p0bTZITmZtelA2TEE2Z0JaS2ZVeXpEN1owbnAzUWVCQktsZ0ZDMk5SUUNKbkVpZkZnZ2dvenRjaG9EM2dSNFVNeV9TYVFFOUpSM0ktVk9iNDhyMnE4YXZBZ2hJWERDOXRHOG9LT3FfTUV6cGNrdVJUUmtQNVQzTFlCdGJYUWU4UUE?oc=5",
    "tier": "Tier 3",
    "temas": [
-    "Abastecimento de etanol"
+    "Biomassa / lenha"
    ]
   },
   {
-   "titulo": "Brasil recebe primeiro navio de etanol anidro dos EUA, com 22 milhões de litros, em Suape",
+   "titulo": "Expansão do etanol de milho esbarra na energia: eucalipto leva seis anos para a primeira colheita",
    "veiculo": "JornalCana",
-   "data": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUmJGckJRTkxxT0lldVQwaUhqSjlLdDFGU3F2eWQzajZONWFBam16S2xKUmVydExWVXlYNU9ZYng0TWtzbnA1VTl0Mkw2Mkpwd040WWhlRnpsVkVuS291WUpzR2ZzMHREOGZJVkU2aExvQWtneGpUX2tPM1dPUUoteE55dlNSaVlhZm0weFNiRGdjM3FjOUh1b0FNYjkxdlR1TzAyNExSZUtVWXlrSUFXT0JsQlg3d05fY1hMQ3JacU1PaDI5?oc=5",
+   "data": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUQ2TU5oTWdNb0NPV2VCeWM2T1dkTW9MNUJFM3VXbnVwUC1iSlFrZ2l3RmJpU2s4MTU4dEJsWnNGNXFvLXpUMW9Nbm1aYUJDWk9aT2pCQVJmMi1xSjRkVXVRU1J2QUZYSWVLbFRCZWFvcFFFM2xsMHFESmpqblUtTUxzWXVRbW90YVlPb21UR0lTWld4VVpLZzVn?oc=5",
+   "tier": "Tier 3",
+   "temas": [
+    "Biomassa / lenha"
+   ]
+  },
+  {
+   "titulo": "Para abastecer usinas de etanol de milho, Mato Grosso aprova 16 ações prioritárias de expansão florestal e biomassa",
+   "veiculo": "Agência da Notícia",
+   "data": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNLS1yT0Q2YjBHbktWbGw0MVJEX1QyUDFtaFY5SG1XclIzQkc0UTlpQ0tVR0ZMemlKbWFwMXJfNHRNbVRUTGM5M3ZDS3lITDRsMmgxMTA0U2UwWHc0TE4tNTlCTDUzN3QwMVdNV2VLTEs4VjBVcjBITHhHZGhybHAzSHFacDhnYkx4b0w3WHpXbm1mbkRPUW53RjdncGlkMnc4N2NqRmlDQWJiX2dYX0lzUXJJQTgxQ0ZOajVKSTM0VHFFOWtuQkExVXdHQ3dDREdYd0cwRXRhSkxpLTdFLVdYbzRvUzhtaFpWTEl5LXhnLS1pRm5JLUZheTYzYl9acVlYLThPcmJubWw?oc=5",
+   "tier": "Tier 4",
+   "temas": [
+    "Biomassa / lenha"
+   ]
+  },
+  {
+   "titulo": "MME diz não haver risco identificado de falta de etanol anidro na entressafra da cana mesmo com mistura de 32%",
+   "veiculo": "CPG Click Petróleo e Gás",
+   "data": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbHdpMDdiSzlyaGs3Y0xKc1dIai1uX2V5MkZGTm42SENVSFdoX0VLNU1ReUFSWmdsSUhhR283WmVyMVBjZkVtc2xjNW94NFZRazZHNTROTk9CMjNlc2M4LXgxbk5zbHREckU3Mm82d3hGS3kzaGZQWHZmdnF5cEcxRE5NSHRMbnA5RGUwZW8yMFBMdVJiOTVQOURWamlJdXliYWxNVG8tMTdMdUpZdHBvTzVmNkx4R2NiOGpQNE9PNnhKdmVzeUJOYUFWY0ZiMzNQV2luQzdGZkZjQTR2Zi1YUjFzNA?oc=5",
    "tier": "Tier 3",
    "temas": [
     "Abastecimento de etanol"
    ]
   },
   {
-   "titulo": "BASF aponta corte de 12% em insumos no etanol com linha Lonate sob demanda do E32",
-   "veiculo": "Brasil Inovador",
-   "data": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTWxZN1lkdHl2aHhOWWZFWV9wQVNEYzZyNEJmS1lnb2NMeUd5X3ptdVg0cm5qaXRMMXpUX1lYZ3RWbGdiN19Ld1hkZzFmZm82OXdvMnhuSFdmSzdYWUo3X05PbS1RaS1oZ0RwWDlqazRrc1VfWWVtaTFtdEVvZk43d0thUGcwMVBDcDg2UldjMS1BcG5sRnlpRldrSHA5Rkpxd180bGpUeEh4SzlVMDlObw?oc=5",
-   "tier": "Tier 4",
-   "temas": [
-    "E32"
-   ]
-  },
-  {
-   "titulo": "Inventário nacional da Embrapa e da UnB usa dados de dez usinas certificadas no RenovaBio e traz o que entra e o que sai da fábrica de…",
-   "veiculo": "Instagram",
-   "data": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tcktGNl9OTnZwR19KSGZOODdZaElBRUVDVkJ1Vk11M1RiSFZZMUdsRTA1NW5EUFBwamxJRHRnanY1UEdxNVlRNzhFM3E3WFp5M3c?oc=5",
-   "tier": "Tier 4",
-   "temas": [
-    "Biomassa / lenha"
-   ]
-  },
-  {
-   "titulo": "O etanol de milho não é uma ameaça às usinas de cana-de-açúcar. É uma oportunidade de expansão. Aproveitar a estrutura industrial e a…",
-   "veiculo": "Instagram",
-   "data": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uQWE2VWFwUXRyUEpRYXowVFc0dktTMkxBbkItbW41WkRlUmdhcmVpTGwxSWtKSERDVHZXNmlDR2lON2U0alR2U21BcHVXMGpuYUZVYUJR?oc=5",
-   "tier": "Tier 4",
-   "temas": [
-    "Biomassa / lenha"
-   ]
-  },
-  {
-   "titulo": "no dia 1º de dezembro o Banco Mundial aprovou até US$ 100 milhões pra Agrícola Alvorada, uma empresa do agro de Mato Grosso que tem a…",
-   "veiculo": "Instagram",
-   "data": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yYVBEaUM3UHl1bzhqT0JYMmFUc1NBeXY1Q2JZZUk4djMxR3dMYUs1QVNpaDhrdkx6T2MzN2k1TjloY2toVGxWeXNGa2RhempIcEE?oc=5",
-   "tier": "Tier 4",
-   "temas": [
-    "Indígenas / conflito fundiário"
-   ]
-  },
-  {
-   "titulo": "A entressafra é um dos grandes desafios das usinas de cana-de-açúcar. 🌱🌽 E a integração com o etanol de milho pode abrir um novo…",
-   "veiculo": "Instagram",
-   "data": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xcDVnd1Buck1hRzdUTk5jNEt4VTVMYk9xaUxHck9PMTdYSVNqZzI3c0hpQTdna0Z1RzB6S1dYLW90Um12alAtMnZPbmV4Xy1wT2k5QTN3?oc=5",
-   "tier": "Tier 4",
+   "titulo": "Mesmo com safra recorde, Brasil recorre a etanol importado para complementar oferta na entressafra",
+   "veiculo": "eixos",
+   "data": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRW4xb1pYRXdjS3I5QjNXSUkzbUJOSVp2VEs5ZG5yVVVZRUdvT3AtTkwzZzhtWWFQdFJiRlVmS2JUaDZJc1lOdkJYcjZJaDRJNlNHWnY4MWtHbmdwdjJBSXFpenF4Y0JlbkljTmVsMVdRVnpQWHBOTXQ1Qk1DR202b2R3QlNwWHNKeXVkWEJ4X2d6OGhyRWJNWkp0UW16anIzbkZaeURuVk1XX1hMeDQ4LW1kU3dJUHNNQWUzMWQ0eEcxMUxiaWtYc2F6QkF0V3VMV3RQY1h5SHRIQlpRaFE?oc=5",
+   "tier": "Tier 3",
    "temas": [
     "Abastecimento de etanol"
    ]
   },
   {
-   "titulo": "Levantamento com dados da ANP de 2020 a 2025 achou 18 configurações produtivas e mostra que 61 usinas comercializam ao mesmo tempo…",
+   "titulo": "Déficit global de açúcar aumenta e etanol ganha força na entressafra",
+   "veiculo": "NovaCana",
+   "data": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWNfMUtUYnV2aU1BbXFrZVFFNzdTOXAyT3plekZxQVRLemhXWENZTGJ1dlNGd2h4anoxQ2Q1YVFVemVrNXpfaGI5SnlodjMtamttMWZiRnJYRnI2d0hKRE4tbmFoVl9Nd053VlRYNVpOTks2bmNtUnluejBNeU1QQy15SHNGdUxrOGoxYmYxQnRtMXlUWFVBeVk2QmRtbF9JSFhUTA?oc=5",
+   "tier": "Tier 3",
+   "temas": [
+    "Abastecimento de etanol"
+   ]
+  },
+  {
+   "titulo": "Caroço de açaí, capim e eucalipto abastecem usinas de etanol de grãos",
+   "veiculo": "Globo Rural",
+   "data": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdnd5SkRNN29BaklzRmktWG9FRTE5bUJMMUFzRW83S3BoUS03OEpLdXEtbUxLbTNVMUltM3VuR2VEb0xlQVA5NmNXSDNqMldLeVUzY1diT1k5Y053NHpCa3VjUXF5UmhDYkVMV0FxVGs3cjNxTzNRNUV6UkdKREQ4S01oazZKWkN3U1BROTk1R25hbGdLQXdPdXRRbXZWOUk2THF6ODFyQzNKS0FlT0o3SzV4S3BkM2tyLVBVekJpanNMMHZyd3hvQ0E2ZmpTektpdjIzWWVVZGJqQ1hl0gHrAUFVX3lxTE1tWHBpeWl6NlFmRV9XUlpCX2RZdzFvcEUxdzVmRlhCaDJfd1lIX0t2OVRqTlh2YU5Od05tSE93a281bmNPaVZHUzMxbmdaN21FcWN3ZjdEVDdrdGRxR2NqYXBCekpJcDFnYXFrY1NMdWxNSk5VVmlubm4tTkF4THdySFgya0cxT2VnNkdKNFBWOGN6bkN1cnRiSms5cXJQR2tRbUdHTk1jc3g5UkhtSUhseUV2aG13dlQzeFlpcVdhcGhPQk01U1AwRm9FdXJMbmpMOFhSakx6MTRud0dxYW9XcU9rM3FNckQtX1k?oc=5",
+   "tier": "Tier 1",
+   "temas": [
+    "Biomassa / lenha"
+   ]
+  },
+  {
+   "titulo": "A Brasbio Brasil Bioenergia já pode vender etanol de milho e sorgo em Uruçuí, no sul do Piauí. A Agência Nacional do Petróleo, Gás…",
    "veiculo": "Instagram",
-   "data": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wVWpKOXRaTzRpbGt3bE9ZRGlxS1poYWxNT3FGWkJjby00SVljVGJJR2VUN3ZGeGcxd1o3V2QxRzF4clhoZ202Q2EtMzRyR2Vld0E?oc=5",
+   "data": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wcHVjR25Jc01pYThjSmtyTHFTWkZFYzQ4MzNNajdkUTRwVTFkZTRZSFVybERSWFlZSEVRUms4Ukd3U09ON3pUSERRUnBJcXBPTlE?oc=5",
    "tier": "Tier 4",
    "temas": [
     "Abastecimento de etanol"
@@ -246,50 +255,50 @@
  ],
  "destaques": [
   {
-   "titulo": "Pecuaristas relatam dificuldade para comprar DDG. O Brasil está exportando tudo?",
-   "veiculo": "CompreRural",
-   "data": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPakg0SzFLdWsxT3hUTDNiRnVrWXhTa2s1LUdtZEg0YUlONUE5Zy11N2U1aEc5N3JieGIwTHJOcjBxcDlZOTN2QjVoYi13bmdtdzZyeDhURk5VbFk5MXFqcXA1ZFNwS19HZktOOERwb1A0M09nc2k1NTFmRU9uOGgyampLWUQwbnlITlpWNVRMVEloOGZlNnNQZkJNV3pUVzZiVjRCQjJnelZwRmM?oc=5",
+   "titulo": "Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisição em etanol de milho",
+   "veiculo": "Exame",
+   "data": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGU1UmxMTXpxUTFrb0hOYnhrQUUzS2dYYWxVUzZhajBUQ0FvRDk3M2pSamd6bS1nQjZOQ3FWMXZjcXJ3azRLMjZ6ejV2ZjRNM1Zmd21YbTI2M3F6aHROSGUtRVJEMmt2UTBrQ2h1UDZyNXZud21ZeWFlS2lCYXVHT3BSTzdENF9NTGthd3ZIOEx3WFk5Vm1ZUC12LWprNzFORllMQzZhNWQwdHpNeHNHOXh4WEd5QUpqTjA4?oc=5",
    "tier": "Tier 1"
   },
   {
-   "titulo": "Impulsionado pelo etanol e exportação de DDG, milho em MT deve ocupar 7,56 milhões de hectares na safra 26/27",
-   "veiculo": "Cliquef5",
-   "data": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZmxvQUVNM3ZBYUlRa1VjVHM5X2g1bE56VXBwTE11VkVNY2s1Z3RFdU1UNlFETFlUTl9KTFZRNXNXT2hJMUI2WVItMG9DTUc3STIwazktZUZFa0h2bFQ3eU9DSFZCaERrUG5aZlllVmhCMTJYYm1LTWd1cG9vUjVRcldRMnRiLUpDSEpEWHktNkQ3YU9EMXpFbHVsZEZkNlJ2REU0VkRvcU5uOWh1NmFnVzIxanN4Zk5TZWxEeG1VaVVFNC1LSVlYWElJa0RTLUltOEk1QVYzT01JcFVjV0RDN1RRSjNkZExLbGV5UW5ONA?oc=5",
-   "tier": "Tier 4"
-  },
-  {
-   "titulo": "3tentos certifica óleo de milho em Mato Grosso para produção de SAF e biodiesel na Europa",
-   "veiculo": "agência eixos",
-   "data": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPU0hYNldpbTNmS3JndW9UYnpLQnlCTDAtb3JoOHdKbVozSmxSTnRiMDZMcGYzVEphTUxURmh6SDFXLVppcTBvaW9GZEN5S2MwNHNURGEzbFc4SEloeTktQk5zUWFvWDVwRTdnTU1WenFWX2FIVkxlRDhHMUh0dExwS3VpRC0wYU5EbVdsMkZIZVNCODk0R1NiQlRtYTFNOUFEU010SWdtTWRCU1hneVZORTVTay05MTQ2bnlHQUJLeEVWNzA0MGp3YjJaNE04NFl4WmZ3MTljbkNEVTFIaFhBTTM3bFZfUV92?oc=5",
+   "titulo": "Mato Grosso aprova 16 ações para ampliar oferta de biomassa às usinas de etanol de milho a partir de 2027",
+   "veiculo": "CPG Click Petróleo e Gás",
+   "data": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVllYa2RKNk41MkptZTdySjd1eV9ZdWhyT240NXgtM0JsOXdra0ptYnZ2TVphc1VzRXFwMXF6RVFHWHVkNTdpWVR3cDB3bXdaaXVUWGNTa2VPRmFhb2p0bTZITmZtelA2TEE2Z0JaS2ZVeXpEN1owbnAzUWVCQktsZ0ZDMk5SUUNKbkVpZkZnZ2dvenRjaG9EM2dSNFVNeV9TYVFFOUpSM0ktVk9iNDhyMnE4YXZBZ2hJWERDOXRHOG9LT3FfTUV6cGNrdVJUUmtQNVQzTFlCdGJYUWU4UUE?oc=5",
    "tier": "Tier 3"
   },
   {
-   "titulo": "Etanol de milho avança e reduz parada das usinas",
-   "veiculo": "Agrolink",
-   "data": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb25YRUlRcFZyVTdOczg4V3hzTjBTNVNsT19WcVpzaHRDT1dDOVkxbVVsQmRQOGE5NDV3RjRKdHQxSmJtei13TmJCYm5CNFJHWTV6ZGotMFlSa0lSbjV3VUR1WUNkZE9WZUE2SUw1S0dGNS1wV3JlNUl6Xzd4T3pNYkM4d2xZanJvbmFHNmhjT1dOVUhMb3Z0OFhYTG84Zw?oc=5",
-   "tier": "Tier 1"
+   "titulo": "Expansão do etanol de milho esbarra na energia: eucalipto leva seis anos para a primeira colheita",
+   "veiculo": "JornalCana",
+   "data": "2026-12-17",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUQ2TU5oTWdNb0NPV2VCeWM2T1dkTW9MNUJFM3VXbnVwUC1iSlFrZ2l3RmJpU2s4MTU4dEJsWnNGNXFvLXpUMW9Nbm1aYUJDWk9aT2pCQVJmMi1xSjRkVXVRU1J2QUZYSWVLbFRCZWFvcFFFM2xsMHFESmpqblUtTUxzWXVRbW90YVlPb21UR0lTWld4VVpLZzVn?oc=5",
+   "tier": "Tier 3"
   },
   {
-   "titulo": "O que aconteceu no frigorífico após 100 dias de teste com DDGS em 368 bois Nelore?",
-   "veiculo": "CompreRural",
-   "data": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFB0ZmdOY0pCLXl4NkYzdDBLZDJCd1k0MmgyTXd4NXU4QWZfUnJRLU52YnZWaVE2SmJOcFBIVHNOMHNfVmxVV0pnUUxEaHBVVGpUcTBRZUtvb0F2ZDJnbXBUOGdWNGs1aGVTZXhUUnNOLWxwYktKUm9PZU9adkRDNHpjQ1lvNDM1OTlVTFhDemxUYlFTU1RoMUJkMV9LS0xzdUF1OTRtbHBnNXhiQTY0?oc=5",
-   "tier": "Tier 1"
+   "titulo": "Para abastecer usinas de etanol de milho, Mato Grosso aprova 16 ações prioritárias de expansão florestal e biomassa",
+   "veiculo": "Agência da Notícia",
+   "data": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNLS1yT0Q2YjBHbktWbGw0MVJEX1QyUDFtaFY5SG1XclIzQkc0UTlpQ0tVR0ZMemlKbWFwMXJfNHRNbVRUTGM5M3ZDS3lITDRsMmgxMTA0U2UwWHc0TE4tNTlCTDUzN3QwMVdNV2VLTEs4VjBVcjBITHhHZGhybHAzSHFacDhnYkx4b0w3WHpXbm1mbkRPUW53RjdncGlkMnc4N2NqRmlDQWJiX2dYX0lzUXJJQTgxQ0ZOajVKSTM0VHFFOWtuQkExVXdHQ3dDREdYd0cwRXRhSkxpLTdFLVdYbzRvUzhtaFpWTEl5LXhnLS1pRm5JLUZheTYzYl9acVlYLThPcmJubWw?oc=5",
+   "tier": "Tier 4"
+  },
+  {
+   "titulo": "ANP autoriza Brasbio a produzir etanol de milho e sorgo em Uruçuí, no sul do Piauí",
+   "veiculo": "Conecta Piauí",
+   "data": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR05rMXRwQmdNYm1fV2EzcFpET3YzeTBZTzZuYXlGTV8tbDByTDNNZm9mbDJKWjZuSGk3cUF4QzVwc0pHX0VxaktNQ1N5RHdpNlliN2VwTHJOUmJXUmZZZkJnRThLOXhKeUJRVGNZcGU0S0RzSlU0d0pZdDFsUjROOXUwYXRWVXFSM2F1MmM1a09BWGx0OUNiSElWcUhPOE1RUkJqc2lreHdmSUEyWWljaHJkNnB5b2RYdmktUzc3UVJaaDlpZXExaEdnVnhTMnPSAdQBQVVfeXFMUFJVTGxyRXBObEd3OF9nSjNLTmx3WGRrRmd4cFhhdllZTkN6SVZvWTBNbDJPbFJKd19Ic2NKdmxCS2JKRzZwcktBNDhueENmc0pIYXVHS2FXTGpTbnlvZEEzQk9rUVBBTS1IVTFRNDFnYVNzazktZHoxeGc0SG1PUExoTDVrTXpTMmJhd3ZDY3ZzYmZJeTVDeE92MGdWZk5ZQV84VGg5ZThadkRhXzZCdzVVMnVaNUFiOURzLXktdTctNFNrbXpQWm11MXRYaGdUbzNLRUo?oc=5",
+   "tier": "Tier 4"
   }
  ],
  "ondeSaiu": {
   "tier": {
-   "Tier 4": 95,
-   "Tier 3": 28,
-   "Tier 1": 10,
+   "Tier 4": 142,
+   "Tier 3": 34,
+   "Tier 1": 25,
    "Tier 2": 3
   },
   "estado": {
-   "Nacional": 133,
+   "Nacional": 201,
    "MT": 3
   }
  }
