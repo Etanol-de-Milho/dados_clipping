@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-21T09:36:38.060Z",
+ "geradoEm": "2026-12-22T09:35:57.058Z",
  "inicioMonitoramento": "2026-11-27",
  "semana": {
   "inicio": "2026-12-14",
@@ -11,12 +11,12 @@
  },
  "parcial": {
   "inicio": "2026-12-21",
-  "ate": "2026-12-21",
-  "noticias": 2
+  "ate": "2026-12-22",
+  "noticias": 25
  },
  "numeros": {
   "noticias": {
-   "atual": 204,
+   "atual": 207,
    "anterior": 136
   },
   "veiculos": {
@@ -28,7 +28,7 @@
    "anterior": 10
   },
   "redes": {
-   "atual": 85,
+   "atual": 87,
    "anterior": 72
   },
   "unem": {
@@ -73,7 +73,7 @@
    "fim": "2026-12-20",
    "parcial": false,
    "incompleta": false,
-   "noticias": 204,
+   "noticias": 207,
    "unem": 2,
    "sensiveis": 14
   },
@@ -82,15 +82,15 @@
    "fim": "2026-12-27",
    "parcial": true,
    "incompleta": false,
-   "noticias": 2,
+   "noticias": 25,
    "unem": 0,
-   "sensiveis": 1
+   "sensiveis": 2
   }
  ],
  "temas": [
   {
    "tema": "Etanol de milho",
-   "atual": 74,
+   "atual": 75,
    "anterior": 49
   },
   {
@@ -100,7 +100,7 @@
   },
   {
    "tema": "SAF",
-   "atual": 20,
+   "atual": 22,
    "anterior": 7
   },
   {
@@ -146,14 +146,14 @@
    "anterior": 0
   },
   {
+   "nome": "Atvos",
+   "atual": 4,
+   "anterior": 3
+  },
+  {
    "nome": "Neomille",
    "atual": 4,
    "anterior": 1
-  },
-  {
-   "nome": "Atvos",
-   "atual": 2,
-   "anterior": 3
   },
   {
    "nome": "Cerradinho",
@@ -255,6 +255,13 @@
  ],
  "destaques": [
   {
+   "titulo": "Da dívida de R$ 12 bilhões ao etanol de milho e SAF: em que pé está o plano bilionário da Atvos",
+   "veiculo": "Andravirtual",
+   "data": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX1AzSEZJcktBaS11MTEycVk3bGZ3OENiX2FOQlY0VVhITmVhMHhJY0s1NEtielRLRzZ4aUdfNnRzcWhmTi1qQWU0dEtCZDg2N3FodmduRmtoai1sVEtiNlEycC04RUd6UTVNRW1mS0tnX1dXZGZHeWZqdEluNEVrZjcwNm5SV0JIaVA2akNSN2NXWW1QTjEtQ3lDekIwcElfY3BrU0hlRTVQem5UVTJVTEZxeUpISHhrc0tya2lHR09Sd1lVazZ4dnlZRk1aTW1PQnc?oc=5",
+   "tier": "Tier 4"
+  },
+  {
    "titulo": "Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisição em etanol de milho",
    "veiculo": "Exame",
    "data": "2026-12-14",
@@ -281,24 +288,17 @@
    "data": "2026-12-16",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNLS1yT0Q2YjBHbktWbGw0MVJEX1QyUDFtaFY5SG1XclIzQkc0UTlpQ0tVR0ZMemlKbWFwMXJfNHRNbVRUTGM5M3ZDS3lITDRsMmgxMTA0U2UwWHc0TE4tNTlCTDUzN3QwMVdNV2VLTEs4VjBVcjBITHhHZGhybHAzSHFacDhnYkx4b0w3WHpXbm1mbkRPUW53RjdncGlkMnc4N2NqRmlDQWJiX2dYX0lzUXJJQTgxQ0ZOajVKSTM0VHFFOWtuQkExVXdHQ3dDREdYd0cwRXRhSkxpLTdFLVdYbzRvUzhtaFpWTEl5LXhnLS1pRm5JLUZheTYzYl9acVlYLThPcmJubWw?oc=5",
    "tier": "Tier 4"
-  },
-  {
-   "titulo": "ANP autoriza Brasbio a produzir etanol de milho e sorgo em Uruçuí, no sul do Piauí",
-   "veiculo": "Conecta Piauí",
-   "data": "2026-12-16",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR05rMXRwQmdNYm1fV2EzcFpET3YzeTBZTzZuYXlGTV8tbDByTDNNZm9mbDJKWjZuSGk3cUF4QzVwc0pHX0VxaktNQ1N5RHdpNlliN2VwTHJOUmJXUmZZZkJnRThLOXhKeUJRVGNZcGU0S0RzSlU0d0pZdDFsUjROOXUwYXRWVXFSM2F1MmM1a09BWGx0OUNiSElWcUhPOE1RUkJqc2lreHdmSUEyWWljaHJkNnB5b2RYdmktUzc3UVJaaDlpZXExaEdnVnhTMnPSAdQBQVVfeXFMUFJVTGxyRXBObEd3OF9nSjNLTmx3WGRrRmd4cFhhdllZTkN6SVZvWTBNbDJPbFJKd19Ic2NKdmxCS2JKRzZwcktBNDhueENmc0pIYXVHS2FXTGpTbnlvZEEzQk9rUVBBTS1IVTFRNDFnYVNzazktZHoxeGc0SG1PUExoTDVrTXpTMmJhd3ZDY3ZzYmZJeTVDeE92MGdWZk5ZQV84VGg5ZThadkRhXzZCdzVVMnVaNUFiOURzLXktdTctNFNrbXpQWm11MXRYaGdUbzNLRUo?oc=5",
-   "tier": "Tier 4"
   }
  ],
  "ondeSaiu": {
   "tier": {
-   "Tier 4": 142,
+   "Tier 4": 145,
    "Tier 3": 34,
    "Tier 1": 25,
    "Tier 2": 3
   },
   "estado": {
-   "Nacional": 201,
+   "Nacional": 204,
    "MT": 3
   }
  }
