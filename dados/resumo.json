@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-25T09:38:41.045Z",
+ "geradoEm": "2026-12-26T09:36:01.407Z",
  "inicioMonitoramento": "2026-11-27",
  "semana": {
   "inicio": "2026-12-14",
@@ -11,8 +11,8 @@
  },
  "parcial": {
   "inicio": "2026-12-21",
-  "ate": "2026-12-25",
-  "noticias": 155
+  "ate": "2026-12-26",
+  "noticias": 170
  },
  "numeros": {
   "noticias": {
@@ -82,7 +82,7 @@
    "fim": "2026-12-27",
    "parcial": true,
    "incompleta": false,
-   "noticias": 155,
+   "noticias": 170,
    "unem": 0,
    "sensiveis": 8
   }
