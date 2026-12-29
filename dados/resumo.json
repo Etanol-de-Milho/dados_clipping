@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-28T09:35:58.413Z",
+ "geradoEm": "2026-12-29T09:36:02.788Z",
  "inicioMonitoramento": "2026-11-27",
  "semana": {
   "inicio": "2026-12-21",
@@ -11,12 +11,12 @@
  },
  "parcial": {
   "inicio": "2026-12-28",
-  "ate": "2026-12-28",
-  "noticias": 2
+  "ate": "2026-12-29",
+  "noticias": 29
  },
  "numeros": {
   "noticias": {
-   "atual": 195,
+   "atual": 196,
    "anterior": 207
   },
   "veiculos": {
@@ -28,7 +28,7 @@
    "anterior": 25
   },
   "redes": {
-   "atual": 87,
+   "atual": 88,
    "anterior": 87
   },
   "unem": {
@@ -82,7 +82,7 @@
    "fim": "2026-12-27",
    "parcial": false,
    "incompleta": false,
-   "noticias": 195,
+   "noticias": 196,
    "unem": 1,
    "sensiveis": 9
   },
@@ -91,15 +91,15 @@
    "fim": "2027-01-03",
    "parcial": true,
    "incompleta": false,
-   "noticias": 2,
+   "noticias": 29,
    "unem": 0,
-   "sensiveis": 0
+   "sensiveis": 2
   }
  ],
  "temas": [
   {
    "tema": "Etanol de milho",
-   "atual": 90,
+   "atual": 91,
    "anterior": 75
   },
   {
@@ -301,13 +301,13 @@
  ],
  "ondeSaiu": {
   "tier": {
-   "Tier 4": 142,
+   "Tier 4": 143,
    "Tier 2": 4,
    "Tier 3": 19,
    "Tier 1": 30
   },
   "estado": {
-   "Nacional": 191,
+   "Nacional": 192,
    "MT": 3,
    "MS": 1
   }
